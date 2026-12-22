@@ -14,7 +14,7 @@
 - [嘉義退學少年持刀返校，暴露校園安全的哪些制度斷鏈？](https://policy.aabe.org.tw/campus-safety/20260310-chiayi-campus-safety-chain.html)：從新北割頸案到嘉義事件——斷鏈在在校預警、離校追蹤、跨系統聯防三個接口；113 年校安通報 341,152 件、113 學年度國中中輟 4,792 人；四點呼籲
 - [國民轉介教育條例](https://policy.aabe.org.tw/campus-safety/2026-03-23-轉介教育條例.html)：國教盟支持立法方向但提出三大配套機制
 - [永和國中霸凌案](https://policy.aabe.org.tw/campus-safety/2026-03-25-永和國中霸凌案.html)：校園霸凌通報機制與制度缺口分析
-- [倡議成果追蹤](https://policy.aabe.org.tw/campus-safety/2026-03-23-倡議成果追蹤.html)：國教盟兩年倡議全紀錄、8 項訴求 6 項獲回應
+- [倡議成果追蹤](https://policy.aabe.org.tw/campus-safety/2026-03-23-倡議成果追蹤.html)：國教盟兩年倡議全紀錄、公聽會修法訴求與官方說明對照
 - [校園唾液快篩二層檢測機制](https://policy.aabe.org.tw/campus-safety/2026-04-02-校園唾液快篩二層檢測機制.html)：科技反制新興毒品
 - [校園菸毒與毒駕新興毒品檢測](https://policy.aabe.org.tw/campus-safety/2025-12-16-校園菸毒與毒駕新興毒品檢測.html)：喪屍煙彈與依托咪酯防制
 - [校安人力追蹤：國教盟與教育部](https://policy.aabe.org.tw/campus-safety/20261001-school-safety-manpower-tracker.html)：本盟從何時談起、教育部怎麼走到校安2000——雙軌時間軸與要求追蹤
@@ -44,7 +44,7 @@
 - [反毒打詐，為什麼不能只靠查緝？](https://policy.aabe.org.tw/youth-health/20260521-anti-drug-anti-fraud-safety-net.html)：2026 青少年藥物濫用預防與犯罪防治國際研討會 Day 1；毒品×詐欺×幫派×性剝削同一犯罪生態系（113 年成少共犯 29.83%、詐欺類 53.06%）；國教盟×共善促進協會四點聯合呼籲
 - [ADHD 用藥，台灣為什麼連藥證都沒有？](https://policy.aabe.org.tw/health/20260522-adhd-drug-licence-gap.html)：lisdexamfetamine／guanfacine／dexamfetamine 在台 TFDA 藥證 0 張（methylphenidate 48 張、atomoxetine 24 張）；不是自費問題而是無合法處方管道；附 18 項跨部會資料缺口與三層立委工具
 - [WHO 為什麼示警「菸草減害」不是科學？](https://policy.aabe.org.tw/health/20260625-who-tobacco-harm-reduction-warning.html)：WHO FCTC COP11 議程 4.5 直指菸草業「減害」論述；ENDS／ENNDS 只是產品分類不是危害分級；喪屍菸彈多透過電子煙裝置流通、部分不含尼古丁
-- [學生輔導法人力落地追蹤：第 11 條施行日期、專輔敘薪與 213 人進度](https://policy.aabe.org.tw/youth-health/20260813-student-counseling-act-implementation.html)：修正公布不等於施行——學輔法第 11、11-1 條施行日期仍待行政院核定；教育部 8/11 預告調高專輔敘薪上限（草案第 36 條自第 11 條施行之日施行）；追蹤三進度：施行日期核定、辦法發布、213 名新增專輔到位
+- [學生輔導法人力落地追蹤：第 11 條施行日期、專輔敘薪與 213 人進度](https://policy.aabe.org.tw/youth-health/20260813-student-counseling-act-implementation.html)：修正公布不等於施行——學輔法第 11、11-1 條定自 2027-01-01 施行（行政院 2026-10-21 令）；專輔人員辦法 2026-11-16 修正發布，自 2027-01-01 施行；追蹤三進度：施行日期核定、辦法發布、213 名新增專輔到位
 - [重懲毒駕之後，新興毒品還有哪三個防制缺口？](https://policy.aabe.org.tw/youth-health/20260610-new-drug-three-gaps.html)：依托咪酯毒駕後行政院 6/4 提 14 項作為，國教盟籲補上三大缺口——處理成少共犯（113 年成少共犯率 29.83%、詐欺類 53.06%）、接住孩子（學生輔導法施行日）、預警下一個毒品（NPS 早期預警機制）
 - [什麼是新興毒品 NPS（新精神活性物質）？](https://policy.aabe.org.tw/youth-health/20260610-nps-explainer.html)：UNODC 定義與 14 大分類、常見種類舉例、台灣檢出趨勢、咖啡包／軟糖／電子煙彈偽裝形式與依托咪酯案例、求助管道
 - [青少年自殺通報九年增 3.3 倍](https://policy.aabe.org.tw/youth-health/2025-12-05-青少年自殺通報.html)：心理健康評估入法倡議
@@ -74,7 +74,7 @@
 - [校事會議該廢除嗎？國教盟公聽會完整書面意見](https://policy.aabe.org.tw/teacher-affairs/20260615-school-affairs-meeting-triage.html)：立法院教育及文化委員會校事會議公聽會書面意見——不廢除而分流（小案前端化解、重案查到底、高風險轉介）、雇主原則上移教育局處、合理管教安全港、三層 15 項建議、韓英日國際借鏡
 - [校事會議知識專頁：是什麼·怎麼進行·修法沿革·爭議數據](https://policy.aabe.org.tw/teacher-affairs/school-affairs-meeting-guide/)：中立事實整理——制度定義與法源、七步流程與法定時限、2019–2026 修法沿革、1,372 件投訴完整漏斗與四方爭點地圖、十個公開報導案例
 - [韓國《2025 教育活動保護手冊》中文重點編譯](https://policy.aabe.org.tw/teacher-affairs/20260615-korea-education-activity-protection-manual.html)：韓國教育部與 KEDI 合編 220 頁手冊結構化編譯——兩級教權保護委員會、全鏈條時限、學生處分計分制、調解前置、被害教師支援 12 項、16 類侵害與 27 種書式；附台灣校事會議改革 10 點借鏡
-- [行政減量三年了，學校的表單真的變少了嗎？國教盟 2024–2026 追蹤](https://policy.aabe.org.tw/teacher-affairs/20260923-teacher-admin-workload-relief-tracker.html)：逐年比對教育部說過什麼／查得到什麼（150 項盤點、104 項調整、導師加給）、第一線觀察、英澳日馬國際做法，並追蹤輔導職務加給 11 月 4 日回應進度
+- [行政減量三年了，學校的表單真的變少了嗎？國教盟 2024–2026 追蹤](https://policy.aabe.org.tw/teacher-affairs/20260923-teacher-admin-workload-relief-tracker.html)：逐年比對教育部說過什麼／查得到什麼（150 項盤點、104 項調整、導師加給）、第一線觀察、英澳日馬國際做法，並追蹤輔導職務加給進度（教育部 11/3 回應「納入研議」）
 
 ## 倡議成果資料庫
 

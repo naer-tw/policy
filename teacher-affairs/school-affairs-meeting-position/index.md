@@ -2,7 +2,7 @@
 title: 校事會議改了，還有三個問題沒答案
 url: https://policy.aabe.org.tw/teacher-affairs/school-affairs-meeting-position/
 version: v5.5
-updated: 2026-10-11
+updated: 2026-12-22
 ---
 
 國教行動聯盟 政策資料庫
@@ -19,7 +19,7 @@ Action Alliance on Basic Education (AABE)
 
 首次發布：2026-10-08
 
-最後更新：2026-10-11
+最後更新：2026-12-22
 
 版本：v5.5
 
@@ -71,13 +71,13 @@ Action Alliance on Basic Education (AABE)
 
 ## 我們要求
 
-國教盟 6/15 就說過：問題不是要不要廢掉校事會議，是先分清哪些案子該查、哪些不該。[source-6] 我們要的是標準公開、判錯有救濟。
+國教盟 6/15 就說過：問題不是要不要廢掉校事會議，是先分清哪些案子該查、哪些不該。[source-6] 12/14 我們再說：名稱可以廢，處理不適任教師的機制不能廢。[source-9] 我們要的是標準公開、判錯有救濟。
 
 1. 請教育部 2026 年底前公開「顯屬」怎麼判的標準，並邀教師、家長、兒少代表共訂。
 2. 請教育部 2026 年底前修規定：結案通知親師生，老師也能申復，不成立者回復名譽。
 3. 請教育部公布上面五項數據，國教盟 2027-01-15 第一次逐項核對。
 4. 請教育部 2026 年底前提出合理管教入法的修正草案。
-5. 國教盟的檢核表等三件：撰寫中、審閱中，10 月 20 日審閱完成後提供。
+5. 國教盟的檢核表等三件：撰寫中、審閱中，完成後提供。
 
 教育部現在就能做的：公開怎麼判的標準，公開檢核表。
 
@@ -114,11 +114,12 @@ Action Alliance on Basic Education (AABE)
 - 2026-06-15：立法院公聽會書面意見 (https://policy.aabe.org.tw/teacher-affairs/20260615-school-affairs-meeting-triage.html)；同日新聞稿 (https://aabe.org.tw/press/2026-06-15-school-affairs-meeting-triage/)
 - 2026-07-28：新聞稿〈教師解聘、考核辦法退回重訂〉(https://aabe.org.tw/press/2026-07-28-teacher-dismissal-rules-returned/)
 - 2026-10-07：國教盟對新規定的回應 (https://aabe.org.tw/press/2026-10-07-school-affairs-meeting-revision-response/)
-- 檢核表、使用說明、案例說明三件：撰寫中、審閱中（10 月 20 日審閱完成後提供）
+- 檢核表、使用說明、案例說明三件：撰寫中、審閱中，完成後提供
 
 ## 版本紀錄
 
 - v5.5｜2026-10-11｜白話重寫版，取代 v4.7.1
+- v5.5｜2026-12-22｜拿掉已過的日期，補上 12 月 14 日新聞稿的立場
 
 ## 參考文獻
 
@@ -130,5 +131,6 @@ Action Alliance on Basic Education (AABE)
 6. <a id="source-6"></a>國教行動聯盟（2026年6月15日）。校事會議不是廢不廢，而是分不分流——國教盟籲案件上移教育局處、合理管教提升法律位階〔新聞稿〕。https://aabe.org.tw/press/2026-06-15-school-affairs-meeting-triage/
 7. <a id="source-7"></a>國教行動聯盟（2026年10月7日）。對教育部修正發布解聘辦法與考核辦法之回應〔國教盟對媒體回應〕。https://aabe.org.tw/press/2026-10-07-school-affairs-meeting-revision-response/
 8. <a id="source-8"></a>教育基本法第8條。全國法規資料庫。2026年10月10日擷取自 https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020045
+9. <a id="source-9"></a>國教行動聯盟（2026年12月14日）。「校事會議」名稱可以廢，處理不適任教師的機制不能廢〔新聞稿〕。https://aabe.org.tw/press/2026-12-14-school-affairs-meeting-teacher-review-committee/
 
 **提出單位**：國教行動聯盟（Action Alliance on Basic Education, AABE，民間團體） 理事長 王瀚陽
