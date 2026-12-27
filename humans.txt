@@ -17,7 +17,7 @@ Twitter / Facebook：https://www.facebook.com/twedumove/
 感謝所有跨黨派立委、政府機關、民團、基金會與學校單位的支持與合作。
 
 /* SITE */
-Last update: 2026-04-19
+Last update: 2026-12-27
 Standards: HTML5, CSS3, JSON-LD (Schema.org)
 Components: Inter + Noto Sans TC, vanilla JS
 Hosting: GitHub Pages

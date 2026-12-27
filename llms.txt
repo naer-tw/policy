@@ -37,7 +37,7 @@
 - [人工生殖法修法風險](https://policy.aabe.org.tw/child-health/2026-01-14-人工生殖法修法風險.html)：早產 2.4 倍、低體重 2.3 倍的隱匿風險
 - [兒童消失危機-育兒津貼翻倍](https://policy.aabe.org.tw/child-health/2026-04-01-兒童消失危機-育兒津貼翻倍.html)：200 億幽靈預算分析
 
-### 青少年身心健康（10 篇）
+### 青少年身心健康（15 篇；以下列出 10 篇，其餘見分類頁）
 青少年自殺防治、心理健康、菸害防制、電子煙管制、世代禁菸、新興毒品防制
 - [青少年健康議題總覽](https://policy.aabe.org.tw/youth-health/)
 - [健康政策議題總覽](https://policy.aabe.org.tw/health/)
@@ -52,7 +52,7 @@
 - [健康台灣無菸品世代](https://policy.aabe.org.tw/health/2026-04-24-健康台灣無菸品世代.html)：英國世代禁菸法 vs 台灣應推動全面禁絕新型菸品（含電子煙、加熱菸、尼古丁袋）
 - [心理健康城市是什麼？為什麼要從下游救援走向上游預防？](https://policy.aabe.org.tw/youth-health/20261007-mental-health-city-upstream-prevention.html)：心理健康不是等到需要治療才開始。整理臺灣心理健康聯盟與國教盟世界心理健康日聯合新聞稿：共同宣言、三項行動主張、長河比喻與上游預防，以及 10 月 14 日六項承諾書預告。
 
-### 教育政策與改革（8 篇）
+### 教育政策與改革（9 篇）
 實驗教育、偏鄉公校、性平法、營養午餐、教育平權
 - [教育改革議題總覽](https://policy.aabe.org.tw/education-reform/)
 - [大型路跑再撞統測，考生的赴考風險由誰承擔？](https://policy.aabe.org.tw/education-reform/20260423-marathon-vs-tvec-exam.html)：115 學年度四技二專統測（報名 65,802 人＋二技 5,766 人）遇台北市路跑交管；四項訴求含大型活動核准前先比對重大考試日期的預先比對機制
@@ -64,8 +64,9 @@
 - [家長立場-全長聯公聽會](https://policy.aabe.org.tw/education-reform/2026-04-15-家長立場-全長聯公聽會.html)：家長團體聯合倡議
 - [免費營養午餐配套](https://policy.aabe.org.tw/school-lunch/2026-01-09-免費營養午餐配套.html)：食育力三大配套建議
 - [國民教育平權](https://policy.aabe.org.tw/school-lunch/2026-04-03-國民教育平權.html)：22 縣市教育落差分析
+- [毒油燒進校園，然後呢？——學校午餐專法懶人包](https://policy.aabe.org.tw/school-lunch/2026-07-10-school-lunch-lazypack.html)
 
-### 教師與校務（6 篇）
+### 教師與校務（7 篇）
 校事會議修法、教師申訴、教師專業、校園民主參與
 - [校事會議：三個問題，我們的答案](https://policy.aabe.org.tw/teacher-affairs/school-affairs-meeting-position/)：誰受理？誰調查？誰審？——國教行動聯盟的主張與追蹤
 - [教師事務議題總覽](https://policy.aabe.org.tw/teacher-affairs/)

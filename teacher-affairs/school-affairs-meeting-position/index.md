@@ -1,7 +1,7 @@
 ---
 title: 校事會議改了，還有三個問題沒答案
 url: https://policy.aabe.org.tw/teacher-affairs/school-affairs-meeting-position/
-version: v5.5
+version: v5.6
 updated: 2026-12-22
 ---
 
@@ -21,7 +21,7 @@ Action Alliance on Basic Education (AABE)
 
 最後更新：2026-12-22
 
-版本：v5.5
+版本：v5.6
 
 ## 先講重點
 
@@ -119,7 +119,7 @@ Action Alliance on Basic Education (AABE)
 ## 版本紀錄
 
 - v5.5｜2026-10-11｜白話重寫版，取代 v4.7.1
-- v5.5｜2026-12-22｜拿掉已過的日期，補上 12 月 14 日新聞稿的立場
+- v5.6｜2026-12-22｜拿掉已過的日期，補上 12 月 14 日新聞稿的立場
 
 ## 參考文獻
 
